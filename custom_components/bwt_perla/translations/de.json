@@ -286,6 +286,7 @@
                 "error_insufficient_regenerativ": "Regeneriermittelvolumen nicht erreicht",
                 "error_stop_wireless_sensor": "Funk-Sensor-Stopp",
                 "error_regenerativ_0": "Regeneriersalz leer",
+                "error_cleaning": "Reinigung läuft",
                 "error_maintenance_customer": "Kundenwartung erforderlich",
                 "error_inspection_customer": "Kundeninspektion erforderlich",
                 "error_maintenance_service": "Technikerwartung erforderlich",

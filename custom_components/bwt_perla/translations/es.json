@@ -286,6 +286,7 @@
                 "error_insufficient_regenerativ": "No se ha alcanzado el volumen de regenerante",
                 "error_stop_wireless_sensor": "Parada por sensor inalámbrico",
                 "error_regenerativ_0": "Sal regenerante agotada",
+                "error_cleaning": "Limpieza en curso",
                 "error_maintenance_customer": "Mantenimiento rutinario pendiente",
                 "error_inspection_customer": "Se requiere una inspección por el cliente",
                 "error_maintenance_service": "Mantenimiento por el técnico pendiente",
