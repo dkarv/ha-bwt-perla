@@ -286,6 +286,7 @@
                 "error_insufficient_regenerativ": "Regeneration agent volume not reached",
                 "error_stop_wireless_sensor": "Stop wireless sensor",
                 "error_regenerativ_0": "Regeneration salt empty",
+                "error_cleaning": "Cleaning ongoing",
                 "error_maintenance_customer": "Routine maintenance due",
                 "error_inspection_customer": "Customer inspection required",
                 "error_maintenance_service": "Technician maintenance due",

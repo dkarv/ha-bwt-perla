@@ -286,6 +286,7 @@
                 "error_insufficient_regenerativ": "A regeneráló anyag térfogata nem érte el a szükséges értéket",
                 "error_stop_wireless_sensor": "Vezeték nélküli érzékelő leállítása",
                 "error_regenerativ_0": "Regeneráló só kifogyott",
+                "error_cleaning": "Tisztítás folyamatban",
                 "error_maintenance_customer": "Ügyfél általi karbantartás szükséges",
                 "error_inspection_customer": "Ügyfél általi ellenőrzés szükséges",
                 "error_maintenance_service": "Szerelői karbantartás szükséges",
